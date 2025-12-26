@@ -1,0 +1,199 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background */
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card */
+.login-card {
+  width: 900px;
+  max-width: 100%;
+  display: flex;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* Left branding section */
+.login-brand {
+  flex: 1;
+  background: linear-gradient(160deg, #2e7d32, #66bb6a);
+  color: white;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-brand h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.login-brand p {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Right form section */
+.login-form {
+  flex: 1;
+  padding: 60px 50px;
+}
+
+.login-form h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+  color: #2e7d32;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Form fields */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #66bb6a;
+  box-shadow: 0 0 0 3px rgba(102, 187, 106, 0.2);
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 13px;
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(67, 160, 71, 0.3);
+}
+
+/* Footer */
+.footer-text {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-card {
+    flex-direction: column;
+  }
+
+  .login-brand {
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .login-form {
+    padding: 40px 30px;
+  }
+}
+
+/* Register buttons container */
+.register-actions {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Base register button */
+.register-btn {
+  padding: 10px 18px;
+  font-size: 13px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  min-width: 140px;
+}
+
+/* Shop button */
+.register-btn.shop {
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  color: white;
+}
+
+.register-btn.shop:hover {
+  box-shadow: 0 8px 18px rgba(255, 160, 0, 0.35);
+  transform: translateY(-1px);
+}
+
+/* User button */
+.register-btn.user {
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  color: white;
+}
+
+.register-btn.user:hover {
+  box-shadow: 0 8px 18px rgba(33, 150, 243, 0.35);
+  transform: translateY(-1px);
+}
+
+/* Seller button */
+.register-btn.seller {
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  color: white;
+}
+
+.register-btn.seller:hover {
+  box-shadow: 0 8px 18px rgba(156, 39, 176, 0.35);
+  transform: translateY(-1px);
+}
+
+/* Mobile spacing */
+@media (max-width: 480px) {
+  .register-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+}
